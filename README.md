@@ -2,7 +2,7 @@
 
 **A tracked mobile screening plant with selectable material separation for Dirt Town.**
 
-[Downloads & releases](https://github.com/ignoroth/DirtTown-Frontier/releases) · [Report an issue](https://github.com/ignoroth/DirtTown-Frontier/issues)
+[Download v0.9.5](https://github.com/ignoroth/DirtTown-Frontier/releases/tag/v0.9.5) · [Steam Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=3867839081) · [Report an issue](https://github.com/ignoroth/DirtTown-Frontier/issues)
 
 > [!IMPORTANT]
 > The Steam Workshop vehicle alone does not provide functional material sorting. The separate Frontier Sorter native plugin and a compatible Native Mod Loader are required.
@@ -41,16 +41,16 @@ Additional machines can extract other supported materials. Use crushers or stock
 
 ## Installation
 
-The release packages are being prepared for distribution. Check the [Releases page](https://github.com/ignoroth/DirtTown-Frontier/releases) for the available packages and the installation instructions included with each version.
+Download the release packages from [v0.9.5](https://github.com/ignoroth/DirtTown-Frontier/releases/tag/v0.9.5). Follow the instructions included in the ZIP. Use only one installation variant.
 
-Two distribution options are planned:
+Two distribution options are available:
 
 | Package | Intended use |
 | --- | --- |
 | **Workshop Companion** | For subscribers of the Frontier Steam Workshop item. Installs the necessary native components without installing a second copy of the vehicle. |
 | **Standalone** | Complete machine and native plugin package for users who do not subscribe to the Workshop item. |
 
-Until the Workshop Companion is available, avoid loading a local Standalone machine and the Workshop version at the same time.
+If you subscribe to the [Workshop item](https://steamcommunity.com/sharedfiles/filedetails/?id=3867839081), choose Workshop Companion. Do not load a local Standalone machine and the Workshop version at the same time. Existing 0.9.4 installer receipts should be rolled back using the original package before changing variants; disable any duplicate local vehicle that is restored.
 
 The player setup uses the official [RaresKeY Dirt Town Native Mod Loader v0.7.9](https://github.com/RaresKeY/dirt-town-mods/releases/tag/v0.7.9) Runtime Only release. The installer verifies the upstream release checksums before installing the runtime. Compatible existing dtclient installations can be preserved through chainloading. dtclient itself is not distributed with Frontier.
 
@@ -78,7 +78,7 @@ Linux dtserver / Docker Compose integration is under testing. The experimental s
 | --- | --- |
 | Windows single-player sorting | Tested successfully |
 | Material separation and tandem screening | Demonstrated in single-player |
-| Automatic Windows installer | 0.9.4 install and upstream download tested; updated launcher awaiting a live test |
+| Automatic Windows installer | 0.9.4 install and upstream download tested; v0.9.5 split launcher awaiting a live test |
 | Linux / Proton gameplay | Awaiting live testing |
 | Co-op and dedicated server synchronization | Experimental — not verified |
 
@@ -100,6 +100,7 @@ Please remove private connection details, account information, and any secrets f
 
 | Version | Milestone |
 | --- | --- |
+| 0.9.5 | Workshop Companion and Standalone distribution split; native-only Companion installer. |
 | 0.9.4a | Improved Windows setup launcher; preserves existing security settings. |
 | 0.9.4 | One-time player installer, verified runtime download and reversible installation. |
 | 0.9.3 | Experimental co-op and dedicated-server test package. |
